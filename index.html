@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FREE V-BUCKS / GIFT CARD GENERATOR</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #1a1a1a;
+            color: white;
+            padding-top: 100px;
+        }
+        #troll-btn {
+            padding: 15px 30px;
+            font-size: 20px;
+            background-color: #ff4757;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            position: absolute;
+            transition: 0.1s ease;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Claim Your Free $100 Gift Card!</h1>
+    <p>Click the button below to claim your code instantly.</p>
+    
+    <!-- The trick button -->
+    <button id="troll-btn" onclick="rickroll()">CLAIM NOW</button>
+
+    <script>
+        const btn = document.getElementById('troll-btn');
+
+        // Move the button away when the cursor gets close
+        btn.addEventListener('mouseover', function() {
+            const x = Math.random() * (window.innerWidth - btn.clientWidth);
+            const y = Math.random() * (window.innerHeight - btn.clientHeight);
+            btn.style.left = x + 'px';
+            btn.style.top = y + 'px';
+        });
+
+        // Backup plan: If they somehow manage to click it
+        function rickroll() {
+            window.location.href = "https://youtube.com";
+        }
+    </script>
+
+</body>
+</html>
